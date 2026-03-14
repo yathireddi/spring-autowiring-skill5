@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/context
+           http://www.springframework.org/schema/context/spring-context.xsd">
+
+    <!--
+        Task 5a: XML Configuration alternative
+        Enables @Autowired, @Component, @Value annotation processing
+        Scans com.skill5.beans package for @Component classes
+    -->
+
+    <!-- Enable annotation-based configuration -->
+    <context:annotation-config/>
+
+    <!-- Component scan - detects @Component classes automatically -->
+    <context:component-scan base-package="com.skill5.beans"/>
+
+</beans>
